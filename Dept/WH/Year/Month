@@ -14,16 +14,16 @@ If IsObject(WScript) Then
 End If
 session.findById("wnd[0]").resizeWorkingPane 90,22,false
 session.findById("wnd[0]/tbar[0]/btn[12]").press
-session.findById("wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[0]/shell").doubleClickNode "F00146"
+session.findById("wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[0]/shell").doubleClickNode "F00146" 'page
 session.findById("wnd[0]/usr/radP_DET").select
 session.findById("wnd[0]/usr/chkP_SECTTL").selected = true
 session.findById("wnd[0]/usr/chkP_STOTTL").selected = true
 session.findById("wnd[0]/usr/chkP_PRHTTL").selected = true
-session.findById("wnd[0]/usr/ctxtP_BUKRS").text = "STH1"
-session.findById("wnd[0]/usr/txtS_SECTIO-LOW").text = "G207" 'Dept_code
+session.findById("wnd[0]/usr/ctxtP_BUKRS").text = "xxx" 'company
+session.findById("wnd[0]/usr/txtS_SECTIO-LOW").text = "Gxx" 'Dept_code
 session.findById("wnd[0]/usr/txtS_STORAG-LOW").text = "W011" 'WH_code
 session.findById("wnd[0]/usr/txtS_STORAG-HIGH").text = "W012" 'WH_code
-session.findById("wnd[0]/usr/ctxtS_MATERI-LOW").text = "*MA*"
+session.findById("wnd[0]/usr/ctxtS_MATERI-LOW").text = "*MA*" 'customer code
 session.findById("wnd[0]/usr/txtP_SGJAHR").text = "2025"
 session.findById("wnd[0]/usr/txtP_SMONAT").text = "12"
 session.findById("wnd[0]/usr/txtP_EGJAHR").text = "2025"
